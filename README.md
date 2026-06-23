@@ -1,4 +1,11 @@
 # Finguard
+## Instalaçao das dependencias do Python
+
+```
+pip3 install -r requirements.txt
+```
+
+
 ## Como rodar os comandos (teste no Mac)
 
 ### Primeira opçao de texto unico
